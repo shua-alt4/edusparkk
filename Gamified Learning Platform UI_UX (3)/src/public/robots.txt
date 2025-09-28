@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://eduspark.app/sitemap.xml
+
+# Block access to sensitive files
+Disallow: /sw.js
+Disallow: /manifest.json
+Disallow: /browserconfig.xml
+
+# Allow access to main app routes
+Allow: /
+Allow: /dashboard
+Allow: /achievements
+Allow: /leaderboard
+Allow: /teacher
+Allow: /family
+Allow: /help
+Allow: /contact
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
